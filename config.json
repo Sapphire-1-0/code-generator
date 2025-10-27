@@ -1,0 +1,8 @@
+{
+  "input_dir": "input",
+  "output_dir": "output",
+  "max_length": 8,
+  "files": {
+    "insurance_carriers.csv": "DS"
+  }
+}
